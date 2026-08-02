@@ -1,0 +1,1121 @@
+/*Portfolio*/
+
+@import url(./imageprojet/photo.jpg);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+font-family: 'Times New Roman', 'Times New Roman', Times, serif;
+
+}
+
+body {
+margin: 0;
+color: #ededed;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+.logo {
+    font-size: 20px;
+    color: purple;
+    text-decoration: none;
+    font-weight: 600;
+}
+.navbar a {
+
+    font-size: medium;
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: 0.3s;
+
+}
+
+.navbar a:hover,
+.navbar a.active {
+
+    color: purple;
+}
+.Accueil {
+    height: 100vh;
+    background: linear-gradient( rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(./imageprojet/photo3.jpg) no-repeat ;
+    background-size: cover;
+    background-position: 20% center;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.Présentation {
+    background: none;
+    max-width: 600px;
+
+}
+.Présentation h1 {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.Présentation h3 {
+    color: purple;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.Présentation p{
+    font-size: 16px;
+    margin: 20px 0 40px;
+}
+
+.Présentation .btn-box {
+    display: flex;
+    justify-content: space-between;
+    width: 345px;
+    height: 50px;
+}
+.btn-box a{
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 100%;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 19px;
+    color: #f8f6f6;
+    text-decoration: none;
+    letter-spacing: 1px;
+    z-index: 1;
+    overflow: hidden;
+    transition: .5s;
+}
+.btn-box a :hover{
+    color: rgb(65, 65, 149);
+}
+.btn-box a:nth-child(2){
+    background: transparent;
+    color: rgb(74, 74, 207);
+}
+.btn-box a:nth-child(2) :hover{
+    color: #3b81b0;
+}
+.btn-box a:nth-child(2) ::before {
+    background: rgb(67, 67, 180);
+}
+.btn-box a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: purple;
+    z-index: -1;
+    transition: .5s;
+}
+.btn-box a:hover::before {
+    width: 100%;
+
+}
+.Accueil-sci {
+    position: absolute;
+    bottom: 40px;
+    width: 50px;
+    display: flex;
+    
+}
+.Accueil-sci a {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #00abf0;
+    text-decoration: none;
+    z-index: 1;
+    overflow: hidden;
+}
+.Accueil-sci a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background:purple ;
+    z-index: -1;
+    transition: .5s;
+} 
+.Accueil-sci a:hover::before {
+width: 100%;
+}
+html {
+    scroll-behavior: smooth;
+}
+.Apropos {
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 60px;
+padding: 100px 10%;
+background-color: #fff;
+}
+.Apropos h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.Apropos p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+.apropos-img img{
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.apropos-texte {
+    max-width: 700px;
+    color: #000;
+}
+.apropos-texte h2 {
+    font-size: 45px;
+    margin-bottom: 25px;
+    color: purple;
+}
+.apropos-texte p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+#formation {
+position: relative;
+background-image: url("imageprojet/photo2.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+padding: 100px 10%;
+text-align: center;
+overflow: hidden;
+
+}
+/*couche transparente au dessus de l'image*/
+#formation::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(20,20,20,0.65);
+    z-index: 1;
+
+}
+
+/* tout le contenu reste au dessus */
+#formation > *{
+    position: relative;
+    z-index: 2;
+}
+
+#formation h2 {
+
+font-size: 40px;
+margin-bottom: 60px;
+color: purple;
+
+}
+
+
+
+.tree {
+display: flex;
+flex-direction: column;
+align-items: center;
+position: relative;
+}
+
+
+/* Carte formation */
+.formation-card {
+
+width: 350px;
+
+padding: 30px;
+
+border-radius: 25px;
+
+background: #ffffff;
+
+border: 3px solid purple;
+
+box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+
+transition: 0.4s;
+
+}
+
+
+.formation-card:hover {
+
+transform: translateY(-10px);
+
+}
+
+
+/* Logo */
+
+.formation-card img {
+
+width: 90px;
+height: 90px;
+
+object-fit: contain;
+
+margin-bottom: 15px;
+
+}
+
+
+/* Nom de l'école */
+
+.formation-card h3 {
+
+color: purple;
+
+font-size: 24px;
+
+margin-bottom: 10px;
+
+}
+
+
+/* Années */
+
+.formation-card span {
+
+display: inline-block;
+
+background: purple;
+
+color: white;
+
+padding: 8px 20px;
+
+border-radius: 20px;
+
+font-size: 18px;
+
+font-weight: bold;
+
+margin-bottom: 15px;
+
+}
+
+
+/* Description */
+
+.formation-card p {
+
+color: #222;
+
+font-size: 17px;
+
+line-height: 1.6;
+
+font-weight: 500;
+
+}
+
+
+
+/* Tronc de l'arbre */
+
+.branch {
+
+height: 80px;
+
+width: 6px;
+
+background: purple;
+
+}
+/*documents*/
+.documents {
+
+    margin-top: 80px;
+
+    padding: 40px;
+
+    text-align: center;
+
+}
+
+
+.documents h3 {
+
+    font-size: 30px;
+
+    color: purple;
+
+}
+
+
+.document-btn {
+
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 15px 35px;
+
+    background: purple;
+
+    color: white;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+
+.document-btn:hover {
+
+    background: purple;
+
+    transform: translateY(-5px);
+
+}
+
+.documents-page {
+
+    min-height: 100vh;
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 80px 10%;
+
+
+    background-image: url("imageprojet/photo2.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+
+/* voile transparent sur l'image */
+
+.documents-page::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(0,0,0,0.55);
+
+}
+
+
+/* contenu au-dessus du fond */
+
+.documents-container {
+
+    position: relative;
+
+    z-index: 1;
+
+    text-align: center;
+
+    color: white;
+
+}
+
+
+
+.documents-container h1 {
+
+    font-size: 45px;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.documents-container p {
+
+    font-size: 20px;
+
+    margin-bottom: 50px;
+
+}
+
+
+
+.document-grid {
+
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    flex-wrap: wrap;
+
+}
+
+
+
+.document-card {
+
+    background: rgba(255,255,255,0.95);
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    width: 280px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+
+}
+
+
+
+.document-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+
+
+.document-card h2 {
+
+    color: purple;
+
+    margin-bottom: 25px;
+
+}
+
+
+
+.document-card a {
+
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    background: purple;
+
+    color: white;
+
+    border-radius: 25px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+
+
+.document-card a:hover {
+
+    background: purple;
+
+}
+
+/*Expérience*/
+
+#expérience{
+
+padding:100px 10%;
+background-image: url(imageprojet/photo2.jpg);
+
+}
+
+#expérience h2{
+
+text-align:center;
+
+font-size:45px;
+
+margin-bottom:80px;
+
+color:white;
+
+}
+
+.timeline{
+
+position:relative;
+
+max-width:1200px;
+
+margin:auto;
+
+}
+
+.timeline::after{
+
+content:"";
+
+position:absolute;
+
+width:4px;
+
+background:purple;
+
+top:0;
+
+bottom:0;
+
+left:50%;
+
+margin-left:-2px;
+
+}
+
+.timeline-item{
+
+padding:20px 40px;
+
+position:relative;
+
+width:50%;
+
+}
+
+.timeline-item.left{
+
+left:0;
+
+}
+
+.timeline-item.right{
+
+left:50%;
+
+}
+
+.timeline-item::after{
+
+content:"";
+
+position:absolute;
+
+width:22px;
+
+height:22px;
+
+background:white;
+
+border:5px solid purple;
+
+border-radius:50%;
+
+top:40px;
+
+right:-14px;
+
+z-index:2;
+
+}
+
+.timeline-item.right::after{
+
+left:-14px;
+
+}
+
+.timeline-content{
+    background: rgba(255,255,255,0.97);
+    color: #222;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+}
+
+.timeline-content:hover{
+
+transform:translateY(-8px);
+
+}
+
+.timeline-content img{
+
+width:70px;
+
+height:70px;
+
+object-fit:contain;
+
+margin-bottom:15px;
+
+}
+
+.timeline-content h3{
+    color:purple;
+    font-size:26px;
+    margin-bottom:8px;
+}
+
+.timeline-content h4{
+    color:#444;
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+.timeline-content span{
+    display:inline-block;
+    background:purple;
+    color:white;
+    padding:8px 18px;
+    border-radius:30px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.timeline-content p{
+    color:#222;
+    line-height:1.8;
+    font-size:17px;
+}
+.skills{
+    margin-top:20px;
+}
+
+.skills span{
+
+    display:inline-block;
+
+    margin:6px;
+
+    padding:8px 15px;
+
+    border-radius:30px;
+
+    background:#efe8ff;
+
+    color:purple;
+
+    font-weight:600;
+
+    font-size:14px;
+
+}
+
+/*projets*/
+
+#projets{
+
+    padding:100px 8%;
+
+}
+
+#projets h2{
+
+    text-align:center;
+
+    font-size:45px;
+
+    color:purple;
+
+    margin-bottom:60px;
+
+}
+
+.project-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+
+}
+
+.project-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.project-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.project-info{
+
+    padding:25px;
+
+}
+
+.project-info h3{
+
+    color:purple;
+
+}
+
+.project-info p{
+
+    color:#444;
+
+    line-height:1.6;
+
+}
+
+.project-skills{
+
+    margin:20px 0;
+
+}
+
+.project-skills span{
+
+    display:inline-block;
+
+    background:#EFE8FF;
+
+    color:purple;
+
+    padding:8px 15px;
+
+    border-radius:20px;
+
+    margin:5px;
+
+}
+
+.project-info a{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:12px 22px;
+
+    background:purple;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+}
+
+/*doc projet*/
+.projet-page{
+
+    max-width:1000px;
+
+    margin:auto;
+
+    padding:80px 10%;
+
+    text-align:center;
+
+}
+
+.projet-page h1{
+
+    color:purple;
+
+    margin-bottom:30px;
+
+}
+
+.projet-page img{
+
+    width:70%;
+
+    max-width:600px;
+
+    border-radius:20px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+}
+
+.projet-page h2{
+
+    margin-top:40px;
+
+    color:purple;
+
+}
+
+.projet-page p{
+
+    line-height:1.8;
+
+    color:#333;
+
+    font-size:18px;
+
+}
+
+.competences{
+
+    margin:30px 0;
+
+}
+
+.competences span{
+
+    display:inline-block;
+
+    padding:10px 18px;
+
+    margin:8px;
+
+    background:#EFE8FF;
+
+    color:purple;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+}
+
+.pdf-btn{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:15px 30px;
+
+    background:purple;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.pdf-btn:hover{
+
+    background:purple;
+
+}
+/*contact*/
+
+.contact{
+    width: 100%;
+    min-height: 100vh;
+    padding: 80px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact h2{
+    text-align: center;
+    font-size: 50px;
+    color: purple;
+    margin-bottom: 60px;
+}
+
+.contact-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.contact-left{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.profile-contact{
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid purple;
+    margin-bottom: 30px;
+}
+
+.contact-info h3{
+    color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact-info p{
+    color: #d8d8d8;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.photo-button{
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 35px;
+    background: purple;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.photo-button:hover{
+    transform: scale(1.05);
+}
+
+.contact-form{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 18px;
+    border-radius: 12px;
+    border: 2px solid purple;
+    background: transparent;
+    color: black;
+    font-size: 17px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+    color: #cfcfcf;
+}
+
+.contact-form textarea{
+    height: 180px;
+    resize: none;
+}
+
+.contact-form button{
+    width: 180px;
+    align-self: center;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: purple;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+.contact-info,
+.contact-info h3,
+.contact-info p,
+.contact-info a{
+    color: black !important;
+}
+.profile-contact{
+    width: 350px;
+    height: 350px;
+}
+/*Photographie*/
+
+.gallery {
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 50px;
+
+}
+
+
+.gallery img {
+
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+
+}
+
+
+.gallery-title {
+
+    text-align: center;
+    color: purple;
+    margin-top: 40px;
+
+}
