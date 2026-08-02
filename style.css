@@ -1119,3 +1119,24 @@ margin-bottom:15px;
     margin-top: 40px;
 
 }
+/* Adaptation téléphone et tablette */
+@media screen and (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+}
