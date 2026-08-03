@@ -1479,3 +1479,64 @@ margin-bottom:15px;
     }
 
 }
+/* ======================================= */
+/* RESPONSIVE CONTACT + GALERIE */
+/* ======================================= */
+
+@media screen and (max-width:768px){
+
+    /* CONTACT */
+
+    .contact{
+        padding:60px 20px;
+    }
+
+    .contact h2{
+        font-size:32px;
+        margin-bottom:40px;
+    }
+
+    .contact-container{
+        flex-direction:column;
+        gap:40px;
+    }
+
+    .contact-left,
+    .contact-form{
+        width:100%;
+    }
+
+    .profile-contact{
+        width:220px;
+        height:220px;
+    }
+
+    .contact-info h3{
+        font-size:24px;
+    }
+
+    .contact-info p{
+        font-size:16px;
+    }
+
+    .contact-form button{
+        width:100%;
+    }
+
+    /* GALERIE PHOTO */
+
+    .gallery{
+        grid-template-columns:1fr;
+        padding:20px;
+        gap:20px;
+    }
+
+    .gallery img{
+        height:250px;
+    }
+
+    .gallery-title{
+        font-size:30px;
+    }
+
+}
