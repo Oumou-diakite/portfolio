@@ -1264,3 +1264,218 @@ margin-bottom:15px;
     }
 
 }
+/* ================================================= */
+/* RESPONSIVE - FORMATION */
+/* ================================================= */
+
+@media screen and (max-width: 768px){
+
+    #formation{
+        padding:60px 20px;
+    }
+
+    #formation h2{
+        font-size:32px;
+        margin-bottom:40px;
+    }
+
+    .formation-card{
+        width:100%;
+        max-width:350px;
+        padding:20px;
+    }
+
+    .formation-card img{
+        width:70px;
+        height:70px;
+    }
+
+    .formation-card h3{
+        font-size:20px;
+    }
+
+    .formation-card span{
+        font-size:15px;
+    }
+
+    .formation-card p{
+        font-size:15px;
+    }
+
+    .branch{
+        height:50px;
+    }
+
+    .documents{
+        padding:20px;
+    }
+
+    .documents h3{
+        font-size:26px;
+    }
+
+}
+
+
+/* ================================================= */
+/* RESPONSIVE - EXPERIENCES */
+/* ================================================= */
+
+@media screen and (max-width:768px){
+
+    #expérience{
+
+        padding:60px 20px;
+
+    }
+
+    #expérience h2{
+
+        font-size:32px;
+
+        margin-bottom:40px;
+
+    }
+
+    .timeline::after{
+
+        left:20px;
+
+    }
+
+    .timeline-item{
+
+        width:100%;
+
+        padding-left:60px;
+
+        padding-right:10px;
+
+        margin-bottom:30px;
+
+    }
+
+    .timeline-item.left,
+    .timeline-item.right{
+
+        left:0;
+
+    }
+
+    .timeline-item::after,
+    .timeline-item.right::after{
+
+        left:9px;
+
+        right:auto;
+
+    }
+
+    .timeline-content{
+
+        padding:20px;
+
+    }
+
+    .timeline-content img{
+
+        width:60px;
+
+        height:60px;
+
+    }
+
+    .timeline-content h3{
+
+        font-size:20px;
+
+    }
+
+    .timeline-content h4{
+
+        font-size:17px;
+
+    }
+
+    .timeline-content p{
+
+        font-size:15px;
+
+    }
+
+}
+
+
+/* ================================================= */
+/* RESPONSIVE - PROJETS */
+/* ================================================= */
+
+@media screen and (max-width:768px){
+
+    #projets{
+
+        padding:60px 20px;
+
+    }
+
+    #projets h2{
+
+        font-size:32px;
+
+    }
+
+    .project-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .project-card{
+
+        width:100%;
+
+    }
+
+    .project-card img{
+
+        height:220px;
+
+    }
+
+    .project-info{
+
+        padding:20px;
+
+    }
+
+    .project-info h3{
+
+        font-size:22px;
+
+    }
+
+    .project-info p{
+
+        font-size:15px;
+
+    }
+
+    .project-skills{
+
+        display:flex;
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+    .project-info a{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+}
