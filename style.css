@@ -1,7 +1,5 @@
 /*Portfolio*/
 
-@import url(./imageprojet/photo.jpg);
-
 *{
     margin: 0;
     padding: 0;
@@ -104,14 +102,14 @@ color: #ededed;
     overflow: hidden;
     transition: .5s;
 }
-.btn-box a :hover{
+.btn-box a:hover{
     color: rgb(65, 65, 149);
 }
 .btn-box a:nth-child(2){
     background: transparent;
     color: rgb(74, 74, 207);
 }
-.btn-box a:nth-child(2) :hover{
+.btn-box a:nth-child(2):hover{
     color: #3b81b0;
 }
 .btn-box a:nth-child(2) ::before {
@@ -1137,6 +1135,132 @@ margin-bottom:15px;
     img {
         max-width: 100%;
         height: auto;
+    }
+
+}
+/* ================================================= */
+/* RESPONSIVE - TABLETTE */
+/* ================================================= */
+
+@media screen and (max-width: 992px) {
+
+    .header{
+        padding:20px 5%;
+    }
+
+    .Accueil{
+        padding:0 5%;
+    }
+
+    .Présentation h1{
+        font-size:46px;
+    }
+
+    .Présentation{
+        max-width:500px;
+    }
+
+    .Apropos{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+    }
+
+    .apropos-texte{
+        max-width:100%;
+    }
+
+    .apropos-img img{
+        width:300px;
+        height:auto;
+    }
+
+}
+
+
+/* ================================================= */
+/* RESPONSIVE - TELEPHONE */
+/* ================================================= */
+
+@media screen and (max-width:768px){
+
+    .header{
+        position:relative;
+        flex-direction:column;
+        padding:20px;
+        background:#111;
+    }
+
+    .logo{
+        margin-bottom:15px;
+    }
+
+    .navbar{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .navbar a{
+        margin-left:0;
+        font-size:16px;
+    }
+
+    .Accueil{
+        flex-direction:column;
+        justify-content:center;
+        text-align:center;
+        padding:40px 20px;
+        min-height:100vh;
+    }
+
+    .Présentation{
+        max-width:100%;
+    }
+
+    .Présentation h1{
+        font-size:38px;
+    }
+
+    .Présentation h3{
+        font-size:22px;
+    }
+
+    .Présentation p{
+        font-size:17px;
+    }
+
+    .Présentation .btn-box{
+        width:100%;
+        justify-content:center;
+    }
+
+    .Accueil-sci{
+        position:static;
+        justify-content:center;
+        margin-top:30px;
+        width:100%;
+    }
+
+    .Apropos{
+        flex-direction:column;
+        padding:60px 20px;
+        text-align:center;
+    }
+
+    .apropos-img img{
+        width:260px;
+        height:auto;
+    }
+
+    .apropos-texte h2{
+        font-size:35px;
+    }
+
+    .apropos-texte p{
+        font-size:17px;
+        text-align:left;
     }
 
 }
