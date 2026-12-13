@@ -1088,55 +1088,84 @@ margin-bottom:15px;
     width: 350px;
     height: 350px;
 }
-/*Photographie*/
 
-.gallery {
+/* PAGE PHOTOGRAPHIE */
 
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-    padding: 50px;
-
+.gallery-title {
+    text-align: center;
+    color: purple;
+    margin-top: 60px;
+    font-size: 2.5rem;
 }
 
+.gallery-description {
+    text-align: center;
+    margin: 15px 20px 35px;
+    color: #777;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px 6%;
+}
 
 .gallery img {
-
     width: 100%;
     height: 300px;
     object-fit: cover;
     border-radius: 15px;
-
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
 }
 
+.gallery img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
 
-.gallery-title {
-
+.gallery-back {
     text-align: center;
-    color: purple;
-    margin-top: 40px;
-
+    margin: 30px 0 50px;
 }
-/* Adaptation téléphone et tablette */
+
+.gallery-back a {
+    display: inline-block;
+    padding: 12px 25px;
+    background: purple;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.gallery-back a:hover {
+    opacity: 0.8;
+}
+
+
+/* Adaptation tablette */
+@media screen and (max-width: 992px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Adaptation téléphone */
 @media screen and (max-width: 768px) {
-
-    body {
-        overflow-x: hidden;
-    }
-
-    .navbar {
-        flex-direction: column;
-    }
-
-    section {
+    .gallery {
+        grid-template-columns: 1fr;
         padding: 20px;
+        gap: 20px;
     }
 
-    img {
-        max-width: 100%;
-        height: auto;
+    .gallery img {
+        height: 280px;
     }
 
+    .gallery-title {
+        font-size: 30px;
+    }
 }
 /* ================================================= */
 /* RESPONSIVE - TABLETTE */
@@ -1523,20 +1552,23 @@ margin-bottom:15px;
         width:100%;
     }
 
-    /* GALERIE PHOTO */
+}
+/* Ajustement des titres des expériences */
 
-    .gallery{
-        grid-template-columns:1fr;
-        padding:20px;
-        gap:20px;
+.timeline-content h3 {
+    color: purple;
+    font-size: 23px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.timeline-content h4 {
+    line-height: 1.4;
+}
+
+/* Adaptation du titre sur téléphone */
+@media screen and (max-width: 768px) {
+    .timeline-content h3 {
+        font-size: 19px;
     }
-
-    .gallery img{
-        height:250px;
-    }
-
-    .gallery-title{
-        font-size:30px;
-    }
-
 }
